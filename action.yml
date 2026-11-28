@@ -9,7 +9,7 @@ inputs:
     description: File or folder to check
     default: .
   api-key:
-    description: Hackaiz personal API key (store it as a repository secret). Each check uses credits.
+    description: Hackaiz personal API key (store it as a repository secret). Each check is covered by your Hackaiz plan.
     required: true
   language:
     description: en or fr
@@ -55,7 +55,7 @@ runs:
           if [ "$HK_STRICT" = true ]; then exit 1; fi; exit 0
         fi
         if [ "$code" != 0 ]; then
-          echo "No verdict (error, missing key or credits). Not verified." >> "$GITHUB_STEP_SUMMARY"
+          echo "No verdict (error, missing key or inactive plan). Not verified." >> "$GITHUB_STEP_SUMMARY"
           if [ "$HK_STRICT" = true ]; then exit 1; fi; exit 0
         fi
         echo "No known risk found by rules and expert review. Quality notes (if any) are listed above. This is not a guarantee." >> "$GITHUB_STEP_SUMMARY"

@@ -1,5 +1,5 @@
 // Claude Code PreToolUse hook: `hackaiz hook claude`. Reads the hook JSON on stdin.
-// Only Skill/MCP/package/workflow writes and install commands are checked (each check uses credits).
+// Only Skill/MCP/package/workflow writes and install commands are checked (each check counts toward your Hackaiz plan).
 // Exit 2 blocks Danger, incomplete or unavailable checks. HACKAIZ_HOOK_FAIL_OPEN=1 explicitly opts into advisory mode.
 import { randomUUID } from 'node:crypto';
 const COMPONENT = /(^|\/)(SKILL\.md|mcp\.json|\.mcp\.json|claude_desktop_config\.json|package\.json|requirements\.txt|Dockerfile)$|\.github\/workflows\/[^/]+\.ya?ml$/i;

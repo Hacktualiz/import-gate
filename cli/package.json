@@ -1,6 +1,6 @@
 {
   "name": "@hackaiz/cli",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Hackaiz command-line client: run passive security analyses and check components before you install them",
   "type": "module",
   "bin": {

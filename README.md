@@ -29,8 +29,8 @@ jobs:
 1. Create a key on hackaiz.com, then add it as the repository secret `HACKAIZ_API_KEY`.
 2. Add the file above as `.github/workflows/hackaiz.yml` (GitHub's "Choose a workflow" page does not list Marketplace actions).
 
-- Danger fails the job. No verdict (error, no credits, incomplete) fails too unless `fail-on-incomplete: false`.
-- Each run uses credits. Never give the secret to fork pull requests.
+- Danger fails the job. No verdict (error, plan not active, incomplete) fails too unless `fail-on-incomplete: false`.
+- Each run is covered by your Hackaiz plan. Never give the secret to fork pull requests.
 - SARIF upload to the Security tab needs `security-events: write` in the job permissions. On private repositories it also requires GitHub Code Security (Advanced Security); otherwise GitHub answers `Resource not accessible by integration`. The findings stay visible in the job summary and as annotations either way.
 - Quality notes on Skills (vague description, missing warnings…) appear as notices and never fail the job.
 - Never executes, pushes or merges anything.
